@@ -1,6 +1,6 @@
 import pytest
 
-from src.analytics import calculate_base_100
+from analytics import calculate_base_100
 
 
 def test_calculate_base_100():
