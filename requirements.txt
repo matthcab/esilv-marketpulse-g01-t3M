@@ -4,4 +4,4 @@ yfinance
 dash
 plotly
 pytest
-ruff
+Ruff
