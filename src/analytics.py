@@ -37,7 +37,7 @@ def calculate_base_100(prices):
             {
                 "date": row["date"],
                 "ticker": row["ticker"],
-                "value": row["close"] / first_close * 100,
+                "value": row["close"] / first_close * 10,
             }
         )
 
