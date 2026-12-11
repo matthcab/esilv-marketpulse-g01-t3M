@@ -79,3 +79,10 @@ def test_daily_returns_match_consecutive_closes():
     prices = [{"close": 100.0}, {"close": 110.0}, {"close": 99.0}]
 
     assert calculate_daily_returns(prices) == pytest.approx([10.0, -10.0])
+
+
+def test_daily_returns_reject_zero_previous_close():
+    prices = [{"close": 0.0}, {"close": 10.0}]
+
+    with pytest.raises(ValueError, match="A previous close must be non-zero"):
+        calculate_daily_returns(prices)
