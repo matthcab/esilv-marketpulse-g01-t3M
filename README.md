@@ -61,3 +61,11 @@ src/
 - Bloomberg mapping: `docs/BLOOMBERG_FIELD_MAPPING.md`
 - Checkpoint evidence: `evidence/checkpoint-a/`, `evidence/checkpoint-b/`, `evidence/checkpoint-c/`
 - Team: `Team.md`
+
+## Continuous integration and release
+
+GitHub Actions runs Ruff and then pytest for pull requests. After a merge to
+main, the release workflow runs those same checks before calculating the next
+SemVer tag. Use Conventional Commit titles with squash merges. A `feat:` bumps
+the minor version, and a `fix:` bumps the patch version. Documentation-only
+commits do not create a tag.
