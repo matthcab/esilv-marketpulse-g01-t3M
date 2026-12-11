@@ -42,3 +42,8 @@ def calculate_base_100(prices):
         )
 
     return result
+
+def calculate_daily_returns(prices):
+    closes = [row["close"] for row in prices]
+    adjacent_closes = zip(closes, closes[1:], strict=False)
+    return [(current / previous - 1) * 100 for previous, current in adjacent_closes]
