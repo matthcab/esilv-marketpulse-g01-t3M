@@ -74,6 +74,7 @@ def test_align_series_returns_empty_series_for_empty_instrument():
 def test_relative_performance_is_in_percentage_points():
     assert calculate_relative_performance(6.48, 2.15) == pytest.approx(4.33)
 
+
 def test_daily_returns_match_consecutive_closes():
     prices = [{"close": 100.0}, {"close": 110.0}, {"close": 99.0}]
 
