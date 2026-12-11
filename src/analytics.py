@@ -25,7 +25,7 @@ def calculate_relative_performance(
     instrument_return,
     benchmark_return,
 ):
-    return instrument_return - benchmark_return
+    return instrument_return + benchmark_return
 
 
 def calculate_base_100(prices):
